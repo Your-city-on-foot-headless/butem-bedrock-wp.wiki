@@ -27,7 +27,7 @@
 2. In your VS Code enable this extension: [DDEV](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev).
 
 ## Setup
-- open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-bedrock-wp* directory:  
+- open your VS Code, go to bottom left corner and enable WSL Remote, then open the *__butem-bedrock-wp__* directory:  
 
 ![Recording 2024-03-23 at 13 25 04](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/91e2e2cc-9e5a-4e78-8dd1-30f5592c68ee)  
 
