@@ -43,11 +43,14 @@
            WP_HOME="${DDEV_PRIMARY_URL}"
         ```
 
-4. In Terminal type in ```ddev composer install```
+4. In Terminal type in:
+ `ddev composer install`  
+ `ddev start`  
+
 5. Install LTS version of a nodejs (currently 20.11.0 LTS):<br>
     ```ddev nvm install --lts``` <br>
     ```ddev nvm use --lts```
 6. Import a database: ```ddev import-db --file=.tarballs/db.sql.gz```
 7. Run ```ddev poweroff```
 8. Now fire ```ddev start``` - it should build and print url path for your local development.
-9. Visit your local site.
+9. Visit your local site admin panel on `[your local ${DDEV_PRIMARY_URL}]/wp/wp-admin/`.
