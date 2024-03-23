@@ -5,7 +5,7 @@
 ## Prerequisites
 - min. Windows 10 with [WSL](https://learn.microsoft.com/pl-pl/windows/wsl/install),
 - local environment (if you haven't already):
-  - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to install those plugins via VS Code Extensions tab)):  
+  - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to *__install those plugins via VS Code Extensions tab__*)):  
     - [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial),  
     - [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh),  
     - [DDEV](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev),
@@ -28,6 +28,7 @@ Follow the installation instructions from DDEV site. If you're on Windows system
 
 ## Setup
 - open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-bedrock-wp* directory:  
+
 ![Recording 2024-03-23 at 13 25 04](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/91e2e2cc-9e5a-4e78-8dd1-30f5592c68ee)  
 
 - open an integrated terminal in VS Code, type in `git status` - you should see info that you are on branch *main*,  
