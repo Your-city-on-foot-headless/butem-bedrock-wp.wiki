@@ -8,7 +8,6 @@
   - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to *__install those plugins via VS Code Extensions tab__*)):  
     - [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial),  
     - [Remote SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh),  
-    - [DDEV](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev),
   - [Git Bash](https://gitforwindows.org/)  
 - both projects ([butem-bedrock-wp](https://github.com/Your-city-on-foot-headless/butem-bedrock-wp) and [butem-nuxt](https://github.com/Your-city-on-foot-headless/butem-nuxt)) are in the same location ( __headless-nuxt-wp__ directory ) on Ubuntu:
   - go to Windows Explorer -> Ubuntu:  
@@ -24,7 +23,8 @@
 
 ## **Installation of DDEV**
 
-Follow the installation instructions from DDEV site. If you're on Windows system, you may start [here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows).
+1. Follow the installation instructions from DDEV site. If you're on Windows system, you may start [here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows).
+2. In your VS Code enable this extension: [DDEV](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev).
 
 ## Setup
 - open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-bedrock-wp* directory:  
