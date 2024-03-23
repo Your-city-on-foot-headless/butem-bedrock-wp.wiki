@@ -57,7 +57,7 @@
 
 
 ## Usage
-- start local environment:
+- start local environment:  
   `ddev start`  
 
 - __only if there are changes in composer.json__ (plugins have been installed or updated):  
