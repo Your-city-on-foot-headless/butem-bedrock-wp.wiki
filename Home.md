@@ -51,7 +51,7 @@
     ```ddev nvm install --lts``` <br>
     ```ddev nvm use --lts```  
 6. Get database (db.sql.gz) from slack and paste it to `tarballs/` directory.
-7. Import a database: ```ddev import-db --file=.tarballs/db.sql.gz``` - after succesfull import you can remove db.sql.gz from you *.tarballs* directory.
+7. Import a database: ```ddev import-db --file=.tarballs/db.sql.gz``` - *after succesfull import you can remove db.sql.gz from your _.tarballs_ directory*.
 8. Run ```ddev poweroff```
 9. Now fire ```ddev start``` - it should build and print url path for your local development.
 10. Visit your local site admin panel on `[your local ${DDEV_PRIMARY_URL}]/wp/wp-admin/`.  
