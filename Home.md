@@ -62,5 +62,6 @@
 
 - __only if there are changes in composer.json__ (plugins have been installed or updated):  
 
-  `ddev composer install`
+  `ddev composer install`  
+
   `ddev import-db --file=.tarballs/db.sql.gz`
