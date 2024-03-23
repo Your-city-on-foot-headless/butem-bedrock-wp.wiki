@@ -29,7 +29,7 @@
 ## Setup
 - open your VS Code, go to bottom left corner and enable WSL Remote, then open the *__butem-bedrock-wp__* directory:  
 
-![Recording 2024-03-23 at 13 25 04](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/91e2e2cc-9e5a-4e78-8dd1-30f5592c68ee)  
+![Recording 2024-03-23 at 18 13 07](https://github.com/Your-city-on-foot-headless/butem-bedrock-wp/assets/22479664/176e9bc3-54dd-4def-bc50-ab54f6c7e2f4)  
 
 - open an integrated terminal in VS Code, type in `git status` - you should see info that you are on branch *main*,  
 - checkout to branch *dev*: `git checkout dev` - this is a branch for development, you should create all your working branches from this one,
