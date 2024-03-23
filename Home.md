@@ -1,8 +1,8 @@
-## A backend for Butem po mieście project, build with:  
+# A backend for Butem po mieście project, build with:  
 - [**Wordpress on Bedrock**](https://roots.io/bedrock/),  
 - [**DDEV**](https://ddev.readthedocs.io/en/latest/).
 
-### **Installation**:
+## **Installation**:
 
 1. Follow the installation instructions from DDEV site. If you're on Windows system, [here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows) is step by step instruction.
 Also, instruction for installing WSL -> https://learn.microsoft.com/pl-pl/windows/wsl/install
