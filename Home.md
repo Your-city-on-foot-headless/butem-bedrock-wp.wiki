@@ -1,4 +1,6 @@
-## A backend for Butem po mieście project, build with [**Wordpress on Bedrock**](https://roots.io/bedrock/) and [**DDEV**](https://ddev.readthedocs.io/en/latest/).
+## A backend for Butem po mieście project, build with:  
+- [**Wordpress on Bedrock**](https://roots.io/bedrock/),  
+- [**DDEV**](https://ddev.readthedocs.io/en/latest/).
 
 ### **Installation**:
 
