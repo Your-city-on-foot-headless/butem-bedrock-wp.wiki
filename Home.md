@@ -53,4 +53,13 @@
 6. Import a database: ```ddev import-db --file=.tarballs/db.sql.gz```
 7. Run ```ddev poweroff```
 8. Now fire ```ddev start``` - it should build and print url path for your local development.
-9. Visit your local site admin panel on `[your local ${DDEV_PRIMARY_URL}]/wp/wp-admin/`.
+9. Visit your local site admin panel on `[your local ${DDEV_PRIMARY_URL}]/wp/wp-admin/`.  
+
+
+## Usage
+- start local environment:
+  `ddev start`  
+
+- __only if there are changes in composer.json__ (plugins have been installed or updated):
+  `ddev composer install`
+  `ddev import-db --file=.tarballs/db.sql.gz`
