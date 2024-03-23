@@ -7,8 +7,8 @@
 - local environment (if you haven't already):
   - [VS Code](https://code.visualstudio.com/) with extensions (in your IDE go to Extensions tab and enable those plugins (links are just for exact plugin's name reference, it's recommended to install those plugins via VS Code Extensions tab)):  
     - [WSL](https://code.visualstudio.com/docs/remote/wsl-tutorial),  
-    - Remote SSH ([https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)),  
-    - DDEV ([https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev))
+    - [Remote SSH]([https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)),  
+    - [DDEV]([https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev](https://marketplace.visualstudio.com/items?itemName=SimonSiefke.ddev))
   - [Git Bash](https://gitforwindows.org/)  
 - both projects ([butem-bedrock-wp](https://github.com/Your-city-on-foot-headless/butem-bedrock-wp) and [butem-nuxt](https://github.com/Your-city-on-foot-headless/butem-nuxt)) are in the same location ( __headless-nuxt-wp__ directory ) on Ubuntu:
   - go to Windows Explorer -> Ubuntu:  
