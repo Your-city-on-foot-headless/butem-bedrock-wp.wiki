@@ -60,6 +60,7 @@
 - start local environment:
   `ddev start`  
 
-- __only if there are changes in composer.json__ (plugins have been installed or updated):
+- __only if there are changes in composer.json__ (plugins have been installed or updated):  
+
   `ddev composer install`
   `ddev import-db --file=.tarballs/db.sql.gz`
