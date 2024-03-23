@@ -27,10 +27,10 @@
 Follow the installation instructions from DDEV site. If you're on Windows system, you may start [here](https://ddev.readthedocs.io/en/latest/users/install/ddev-installation/#windows).
 
 ## Setup
-- open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-nuxt* directory:  
+- open your VS Code, go to bottom left corner and enable WSL Remote, then open the *butem-bedrock-wp* directory:  
 ![Recording 2024-03-23 at 13 25 04](https://github.com/Your-city-on-foot-headless/butem-nuxt/assets/22479664/91e2e2cc-9e5a-4e78-8dd1-30f5592c68ee)  
 
-- open an integrated terminal in VS Code (marked beneath on a top right side), type in `git status` - you should see info that you are on branch *main*,  
+- open an integrated terminal in VS Code, type in `git status` - you should see info that you are on branch *main*,  
 - checkout to branch *dev*: `git checkout dev` - this is a branch for development, you should create all your working branches from this one,
     - in a project's root find a _.env.example_ file, copy, paste and rename it to .env and adjust some variables as follows:
         ```
